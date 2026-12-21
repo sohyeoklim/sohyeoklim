@@ -41,4 +41,4 @@
 - **Backend**: Java, Spring Boot, Spring Data JPA, JDBC
 - **Data & Messaging**: MySQL, Redis Pub/Sub, SSE
 - **Test & Automation**: k6, Playwright API Test, GitHub Actions
-- **Frontend**: React, TypeScript, React Native, Expo
+- **Infrastructure**: Oracle Cloud, Docker, Docker Compose, Caddy, Cloudflare
